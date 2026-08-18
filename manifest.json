@@ -1,0 +1,7 @@
+{
+  "id": "mermaid",
+  "name": "Mermaid",
+  "version": "0.1.0",
+  "description": "Insert a mermaid fence at the cursor. Preview rendering ships with Dripnex.",
+  "main": "dist/index.js"
+}

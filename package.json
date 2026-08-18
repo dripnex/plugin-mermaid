@@ -1,0 +1,12 @@
+{
+  "name": "dripnex-plugin-mermaid",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dripnex official plugin — insert mermaid diagram fences",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "mkdir -p dist && cp src/index.js dist/index.js",
+    "pack": "dripnex-plugin pack ."
+  }
+}
